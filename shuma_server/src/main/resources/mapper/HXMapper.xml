@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cyuanli.techno.mapper.HXMapper">
+    <!--namespace根据自己需要创建的的mapper的路径和名称填写-->
+    <resultMap id="BaseResultMap" type="com.cyuanli.techno.pojo.HX">
+        <id column="ID" jdbcType="VARCHAR" property="id" />
+        <result column="NAME" jdbcType="VARCHAR" property="name" />
+        <result column="COMMENTS" jdbcType="VARCHAR" property="comments" />
+    </resultMap>
+
+    <sql id="columnList">
+        ID,NAME,COMMENTS
+    </sql>
+    <select id="selectHX" resultType="com.cyuanli.techno.pojo.HX" resultMap="BaseResultMap">
+        select
+        <include refid="columnList"/>
+         from HX_TEST
+    </select>
+</mapper>

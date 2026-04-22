@@ -1,0 +1,36 @@
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10003} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Statement - {conn-10005, pstmt-20000} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10005} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Statement - {conn-10004, pstmt-20001} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10004} closed
+DEBUG main druid.sql.Connection - {conn-10001} connected
+DEBUG main druid.sql.Connection - {conn-10002} connected
+DEBUG main druid.sql.Connection - {conn-10003} connected
+DEBUG main druid.sql.Connection - {conn-10004} connected
+DEBUG main druid.sql.Connection - {conn-10005} connected
+DEBUG http-nio-8080-exec-1 druid.sql.Connection - {conn-10005} pool-connect
+DEBUG http-nio-8080-exec-1 druid.sql.Statement - {conn-10005, pstmt-20000} created. select
+         
+        ID,NAME,COMMENTS
+     
+         from HX_TEST
+DEBUG http-nio-8080-exec-1 druid.sql.Statement - {conn-10005, pstmt-20000} Parameters : []
+DEBUG http-nio-8080-exec-1 druid.sql.Statement - {conn-10005, pstmt-20000} Types : []
+DEBUG http-nio-8080-exec-1 druid.sql.Statement - {conn-10005, pstmt-20000} executed. 9.0775 millis. select
+         
+        ID,NAME,COMMENTS
+     
+         from HX_TEST
+DEBUG http-nio-8080-exec-1 druid.sql.ResultSet - {conn-10005, pstmt-20000, rs-50000} open
+DEBUG http-nio-8080-exec-1 druid.sql.ResultSet - {conn-10005, pstmt-20000, rs-50000} Header: [ID, NAME, COMMENTS]
+DEBUG http-nio-8080-exec-1 druid.sql.ResultSet - {conn-10005, pstmt-20000, rs-50000} Result: [123456, dxh, test]
+DEBUG http-nio-8080-exec-1 druid.sql.ResultSet - {conn-10005, pstmt-20000, rs-50000} closed
+DEBUG http-nio-8080-exec-1 druid.sql.Statement - {conn-10005, pstmt-20000} clearParameters. 
+DEBUG http-nio-8080-exec-1 druid.sql.Connection - {conn-10005} pool-recycle
+INFO http-nio-8080-exec-1 com.cyuanli.techno.controller.HXController - [HX{id='123456', name='dxh', comments='test'}]
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10001} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10002} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10003} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10004} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Statement - {conn-10005, pstmt-20000} closed
+DEBUG SpringApplicationShutdownHook druid.sql.Connection - {conn-10005} closed

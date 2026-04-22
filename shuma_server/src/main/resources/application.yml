@@ -1,0 +1,13 @@
+spring:
+  profiles:
+    active: dev
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.cyuanli.techno.mapper
+  mapUnderscoreToCamelCase: true
+
+logging:
+  level:
+    root: "warn"
+    org.springframework.web: "debug"
